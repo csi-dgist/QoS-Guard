@@ -115,7 +115,15 @@ Tested with Fast DDS 2.6.11 and 2.14.6, Cyclone DDS 0.10.5, and RTI Connext DDS 
 
 If you use QoS Guard in your research, please cite:
 
-> S. Lee, J. Kang, and K.-J. Park, "Dependency Chain Analysis of ROS 2 DDS QoS Policies: From Lifecycle Tutorial to Static Validation."
+> S. Lee, J. Kang, and K.-J. Park, "[Dependency Chain Analysis of ROS 2 DDS QoS Policies: From Lifecycle Tutorial to Static Verification](https://arxiv.org/abs/2509.03381)."
+
+## Research team and contact
+
+The associated paper was authored by **Sanghoon Lee, Junha Kang, and Kyung-Joon Park** at DGIST CSI Lab.
+
+**Research contact:** [Sanghoon Lee](https://github.com/Hun0130), first author of the paper · [research & tools](https://hun0130.github.io/) · [email](mailto:leesh2913@dgist.ac.kr).
+
+For reproducible bugs and feature requests, please use this repository\'s issue tracker.
 
 ## License
 
