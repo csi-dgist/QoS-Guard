@@ -115,7 +115,7 @@ Tested with Fast DDS 2.6.11 and 2.14.6, Cyclone DDS 0.10.5, and RTI Connext DDS 
 
 If you use QoS Guard in your research, please cite:
 
-> S. Lee, J. Kang, and K.-J. Park, "[Dependency Chain Analysis of ROS 2 DDS QoS Policies: From Lifecycle Tutorial to Static Verification](https://arxiv.org/abs/2509.03381)."
+> S. Lee, J. Kang, and K.-J. Park, "[Dependency Chain Analysis of ROS 2 DDS QoS Policies: From Lifecycle Tutorial to Static Validation](https://doi.org/10.1109/JIOT.2026.3728458)," *IEEE Internet of Things Journal*, vol. 13, no. 22, pp. 52810-52824, Nov. 2026. [[arXiv](https://arxiv.org/abs/2509.03381)]
 
 ## Research team and contact
 
